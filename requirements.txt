@@ -1,0 +1,8 @@
+PyQt5==5.15.9
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.100.0
+requests==2.31.0
+PyJWT==2.11.0
+cryptography==42.0.0
+pillow==11.0.0
